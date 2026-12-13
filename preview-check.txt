@@ -1,0 +1,1 @@
+Throwaway check that a branch push makes a Vercel preview. Branch is deleted right after.
