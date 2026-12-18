@@ -1,118 +1,56 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>V Kedar's Command Center</title>
-<meta name="description" content="A video archive of everything V Kedar has been making, in the order it happened."/>
-<meta name="robots" content="noindex"/>
-<meta property="og:title" content="V Kedar's Command Center"/>
-<meta property="og:description" content="A video archive of everything V Kedar has been making, in the order it happened."/>
-<meta name="theme-color" content="#0a0a0a"/>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-weight='700' font-size='28' fill='%23d4af37' text-anchor='middle'%3EVK%3C/text%3E%3C/svg%3E"/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
-<link rel="stylesheet" href="assets/styles.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="The Office of Vikram Kedar — Aces & Babes, a civic initiative in development.">
+<meta name="theme-color" content="#f7f1ea">
+<title>Aces &amp; Babes | Office of Vikram Kedar</title>
+<style>
+:root{--ink:#151c34;--muted:#53596b;--paper:#f7f1ea;--white:#fffcf8;--pink:#ff69b4;--deep:#9d225f;--line:#dcd5d8;--navy:#11182c;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:var(--ink);background:var(--paper);font-family:var(--sans);font-size:16px;line-height:1.55}a{color:inherit;text-underline-offset:4px}a:focus-visible,summary:focus-visible{outline:3px solid var(--deep);outline-offset:5px}.skip{position:absolute;top:-100px;left:10px;background:white;padding:10px;z-index:10}.skip:focus{top:10px}.shell{max-width:1168px;margin:auto;padding-inline:30px}.review{background:var(--navy);color:#fff;text-align:center;font-size:.76rem;font-weight:700;letter-spacing:.09em;padding:9px 18px}.review strong{color:#ffafd4}header{position:sticky;top:0;z-index:3;background:rgba(247,241,234,.97);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.mark{display:grid;place-items:center;width:43px;height:43px;background:var(--pink);font:900 24px var(--serif);letter-spacing:-.17em;padding-right:3px;transform:rotate(-3deg);border:1px solid var(--ink)}.brand-name{display:flex;flex-direction:column;font-weight:800;line-height:1.15;letter-spacing:.03em}.brand-name span{font-size:.66rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}.nav-links{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.nav-links a{font-weight:700;font-size:.86rem;text-decoration:none}.nav-links a:hover{text-decoration:underline}.hero{padding:76px 0 70px;display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:48px}.eyebrow{text-transform:uppercase;letter-spacing:.17em;font-size:.72rem;font-weight:800;color:var(--deep);margin:0 0 16px}.hero h1{font:700 clamp(4.3rem,10vw,9.1rem)/.83 var(--serif);letter-spacing:-.085em;margin:0 0 30px;white-space:nowrap}.hero h1 .amp{color:var(--deep);font-style:italic;font-weight:400;letter-spacing:-.105em}.hero h1 .babes{display:block;margin-top:12px}.hero .lead{font-size:clamp(1.1rem,2.2vw,1.45rem);max-width:560px;margin:0 0 25px;color:var(--muted)}.hero .lead strong{color:var(--ink)}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:1px solid var(--ink);font-size:.9rem;font-weight:800;text-decoration:none;transition:transform .15s,box-shadow .15s;background:var(--pink);box-shadow:4px 4px 0 var(--ink)}.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.btn.secondary{background:transparent;box-shadow:none}.btn.secondary:hover{background:white}.hero-art{position:relative;min-height:400px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid var(--ink);background:var(--navy);color:var(--paper);padding:29px;box-shadow:12px 12px 0 var(--pink)}.hero-art .corner{display:flex;justify-content:space-between;gap:14px;align-items:center;font-size:.69rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;z-index:1}.corner .star{color:var(--pink);font-size:1.6rem;line-height:1}.art-type{font:700 clamp(3.4rem,6vw,6rem)/.8 var(--serif);letter-spacing:-.09em;z-index:1;margin:35px 0 20px}.art-type i{color:var(--pink);font-weight:400}.art-foot{border-top:1px solid #ffffff47;padding-top:15px;display:flex;justify-content:space-between;align-items:end;gap:12px;z-index:1}.art-foot strong{font-size:.84rem;letter-spacing:.08em;text-transform:uppercase}.stripes{position:absolute;right:-70px;bottom:-56px;width:260px;height:330px;transform:rotate(26deg);background:repeating-linear-gradient(0deg,transparent 0 23px,#ff69b421 23px 39px);pointer-events:none}.values-strip{background:var(--pink);border-block:1px solid var(--ink);padding:20px 0}.values-strip .shell{display:flex;align-items:center;justify-content:space-between;gap:20px}.values-strip strong{font:italic 700 1.5rem var(--serif);letter-spacing:-.04em}.values-strip span{font-size:.79rem;text-transform:uppercase;letter-spacing:.12em;font-weight:900}.section{padding:70px 0;border-bottom:1px solid var(--line)}.section-head{max-width:670px;margin-bottom:32px}.section-head h2{font:700 clamp(2.7rem,5vw,4.6rem)/.98 var(--serif);letter-spacing:-.065em;margin:0 0 18px}.section-head p:not(.eyebrow){font-size:1.08rem;color:var(--muted);margin:0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{padding:25px;background:var(--white);border:1px solid var(--line);min-width:0}.card h3{font:700 1.6rem/1.12 var(--serif);letter-spacing:-.04em;margin:0 0 10px}.card p{margin:0;color:var(--muted)}.card .rule{height:5px;width:42px;background:var(--pink);margin:0 0 20px}.card a{display:inline-block;margin-top:17px;font-weight:800;font-size:.86rem}.roadmap{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px}.path{border:1px solid var(--ink);padding:25px;position:relative;background:var(--paper)}.path:first-child{background:var(--navy);color:white}.path:first-child p{color:#d5d8e2}.path h3{font:700 2.3rem/1 var(--serif);letter-spacing:-.05em;margin:8px 0 15px}.path .meta{display:block;text-transform:uppercase;font-weight:800;font-size:.7rem;letter-spacing:.11em;color:var(--deep)}.path:first-child .meta{color:var(--pink)}.path p{color:var(--muted);margin:0 0 20px}.path .next{border-top:1px solid currentColor;padding-top:14px;margin:0;font-size:.85rem;font-weight:700}.source-note{font-size:.82rem;color:var(--muted);margin:18px 0 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:25px}.ledger{background:var(--white);border:1px solid var(--ink);padding:25px}.ledger h3{font:700 1.7rem var(--serif);margin:0 0 14px}.ledger dl{margin:0}.ledger .entry{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--line)}.ledger dt{font-weight:700}.ledger dd{margin:0;text-align:right;color:var(--muted);font-size:.9rem}.ledger .small{font-size:.8rem;color:var(--muted);margin:15px 0 0}.records{display:flex;flex-direction:column;gap:0}.record{border-top:1px solid var(--line);padding:18px 0}.record time{font-size:.75rem;font-weight:800;color:var(--deep);text-transform:uppercase;letter-spacing:.09em}.record h3{font:700 1.35rem var(--serif);margin:5px 0}.record p{color:var(--muted);margin:0;font-size:.92rem}.resource-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.resource{display:flex;justify-content:space-between;gap:16px;align-items:center;border:1px solid var(--line);text-decoration:none;padding:20px;background:var(--white)}.resource:hover{border-color:var(--ink)}.resource strong{display:block;font-size:1.02rem}.resource small{display:block;color:var(--muted);font-size:.84rem}.resource .arrow{color:var(--deep);font-size:1.4rem;font-weight:800}.footer{background:var(--navy);color:var(--paper);padding:44px 0}.footer .shell{display:grid;grid-template-columns:1fr 1fr;gap:35px}.footer h2{font:700 2.2rem var(--serif);margin:0 0 10px;letter-spacing:-.05em}.footer p{color:#cbd0df;max-width:550px;font-size:.85rem;margin:7px 0}.footer nav{display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;align-content:start;font-size:.85rem;font-weight:700}.footer a:hover{color:var(--pink)}@media(max-width:900px){.hero{gap:30px;padding:55px 0}.hero-art{min-height:320px;padding:23px}.nav-links{gap:18px}.hero h1{font-size:clamp(4rem,10vw,7rem)}}@media(max-width:680px){.shell{padding-inline:19px}.nav{min-height:67px;align-items:flex-start;flex-direction:column;gap:10px;padding-block:12px}.nav-links{gap:17px;flex-wrap:nowrap;overflow:auto;width:100%;padding-bottom:3px}.nav-links a{white-space:nowrap;font-size:.81rem}.hero{display:block;padding:44px 0 53px}.hero h1{font-size:clamp(4.4rem,17vw,7rem);margin-bottom:23px}.hero-art{margin:35px 10px 0 0;min-height:294px}.hero .lead{font-size:1.1rem}.art-type{font-size:4.4rem}.values-strip .shell{align-items:flex-start;flex-wrap:wrap;gap:5px}.values-strip span{font-size:.67rem}.section{padding:48px 0}.grid3,.roadmap,.split,.resource-list,.footer .shell{grid-template-columns:1fr}.section-head{margin-bottom:24px}.footer nav{justify-content:flex-start}.path h3{font-size:2rem}.review{font-size:.64rem}.ledger{padding:19px}html{scroll-padding-top:125px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}@media(max-width:340px){.hero h1{font-size:4rem}.art-type{font-size:3.7rem}.actions .btn{width:100%}.ledger .entry{flex-direction:column;gap:3px}.ledger dd{text-align:left}}
+</style>
 </head>
 <body>
-
-<header class="top">
-  <a class="brand" href="./">
-    <span class="monogram">VK</span>
-    <span class="brand-name">Command <em>Center</em></span>
-  </a>
-  <div class="seg" role="tablist" aria-label="View">
-    <button type="button" data-view="grid" class="on">Library</button>
-    <button type="button" data-view="timeline">Evolution</button>
-  </div>
-</header>
-
-<main class="wrap">
-  <section class="hero">
-    <div class="eyebrow" id="ownerLine">V Kedar's</div>
-    <h1>Command <em>Center</em></h1>
-    <p class="tagline" id="tagline">Every video, in the order it happened.</p>
-
-    <div class="stats">
-      <div class="stat">
-        <div class="stat-label">Videos</div>
-        <div class="stat-value" id="statCount">0</div>
-        <div class="stat-sub" id="statCountSub">in the archive</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">First</div>
-        <div class="stat-value" id="statFirst">—</div>
-        <div class="stat-sub" id="statFirstSub"></div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">Latest</div>
-        <div class="stat-value" id="statLatest">—</div>
-        <div class="stat-sub" id="statLatestSub"></div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">Projects</div>
-        <div class="stat-value" id="statProjects">0</div>
-        <div class="stat-sub" id="statProjectsSub">projects</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="controls" id="controls">
-    <div class="toolbar">
-      <input class="search" id="q" type="search" placeholder="Search titles, notes, projects, tags" aria-label="Search videos" autocomplete="off"/>
-      <div class="right">
-        <span class="result-count" id="resultCount"></span>
-        <div class="seg" aria-label="Sort">
-          <button type="button" data-sort="newest" class="on">Newest</button>
-          <button type="button" data-sort="oldest">Oldest</button>
-        </div>
-      </div>
-    </div>
-    <div class="chips hidden" id="projectChips"></div>
-    <div class="chips hidden" id="tagChips"></div>
-  </section>
-
-  <div class="notice hidden" id="notice" role="status"></div>
-
-  <section id="content" aria-live="polite"></section>
-
-  <details class="help">
-    <summary>How to add a video</summary>
-    <ol>
-      <li>From the Mac: <code>python3 scripts/ingest.py path/to/clip.mp4 --title "…" --project "…"</code> copies the file into <code>videos/</code>, makes a poster, and adds the entry to <code>videos/videos.js</code>. Then commit and push.</li>
-      <li>From anywhere: upload to YouTube (unlisted is fine), open <code>videos/videos.js</code> on GitHub, and add an entry with the link, a date, and a title.</li>
-      <li>Vercel republishes <code>main</code> within about a minute.</li>
-    </ol>
-  </details>
-</main>
-
-<div class="player" id="player" hidden role="dialog" aria-modal="true" aria-labelledby="playerTitle">
-  <div class="player-backdrop" data-close></div>
-  <div class="player-box h" id="playerBox">
-    <button class="player-close" id="playerClose" data-close type="button" aria-label="Close">×</button>
-    <div class="player-stage" id="playerStage"></div>
-    <div class="player-info">
-      <div class="player-meta" id="playerMeta"></div>
-      <h2 id="playerTitle"></h2>
-      <p class="player-notes" id="playerNotes"></p>
-      <div class="player-tags" id="playerTags"></div>
-      <div class="player-actions">
-        <a class="btn btn-ghost" id="playerLink" href="#" target="_blank" rel="noopener">Open on YouTube ↗</a>
-        <span class="spacer"></span>
-        <button class="btn btn-ghost" id="playerPrev" type="button">← Prev</button>
-        <button class="btn btn-ghost" id="playerNext" type="button">Next →</button>
-      </div>
-    </div>
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="review"><strong>REVIEW EDITION</strong> &nbsp;·&nbsp; December 18, 2026 &nbsp;·&nbsp; Proposed content, not a public launch</div>
+<header><div class="shell nav">
+<a class="brand" href="#main" aria-label="Aces and Babes home"><span class="mark" aria-hidden="true">A&amp;B</span><span class="brand-name">ACES &amp; BABES<span>Office of Vikram Kedar</span></span></a>
+<nav class="nav-links" aria-label="Main navigation"><a href="#charter">Charter</a><a href="#roadmap">Roadmap</a><a href="#record">Public record</a><a href="command-center.html">Archive ↗</a></nav>
+</div></header>
+<main id="main">
+<div class="shell hero">
+<div><p class="eyebrow">Office of Vikram Kedar</p><h1>Aces <span class="amp">&amp;</span><span class="babes">Babes.</span></h1><p class="lead"><strong>Faith. Country. Service.</strong> A private civic initiative in development, built around constitutional government, personal responsibility and transparent public service.</p>
+<div class="actions"><a class="btn" href="#charter">Read the proposed charter ↓</a><a class="btn secondary" href="#record">View the record</a></div></div>
+<aside class="hero-art" aria-label="Aces and Babes founding concept"><div class="stripes"></div><div class="corner"><span>United States of America</span><span class="star" aria-hidden="true">✦</span></div><div class="art-type">Serve.<br><i>Not</i><br>supremacy.</div><div class="art-foot"><strong>Service before status</strong><span aria-hidden="true">✝ &nbsp; ★</span></div></aside>
 </div>
-
-<footer class="footer">
-  <span>V Kedar's Command Center</span>
-  <span>acesandbabes.com · © <span id="year"></span></span>
-</footer>
-
-<script src="videos/videos.js"></script>
-<script src="assets/app.js"></script>
+<div class="values-strip"><div class="shell"><strong>Character over credentials.</strong><span>Independent judgment · Constitutional limits · No fundraising</span></div></div>
+<section id="charter" class="section"><div class="shell"><div class="section-head"><p class="eyebrow">Proposed charter</p><h2>The standard of service.</h2><p>Principles under review for the initiative. Personal convictions are distinguished from the obligations of public office.</p></div><div class="grid3">
+<article class="card"><div class="rule"></div><h3>Faith &amp; conscience</h3><p>Christian conviction may inform private life. Equal civic rights and freedom of conscience belong to everyone.</p></article>
+<article class="card"><div class="rule"></div><h3>Constitution first</h3><p>Public power is limited by law. Hold any future office to its constitutional duties, not personal preference.</p></article>
+<article class="card"><div class="rule"></div><h3>Service &amp; accountability</h3><p>Judge leadership by work and conduct. Invite scrutiny, correct mistakes openly and disclose the initiative’s status honestly.</p></article>
+</div></div></section>
+<section id="roadmap" class="section"><div class="shell"><div class="section-head"><p class="eyebrow">Exploratory civic roadmap</p><h2>Three distinct offices.</h2><p>A planning framework for 2028, not a declaration of candidacy, nomination, endorsement, or ballot qualification.</p></div>
+<div class="roadmap">
+<article class="path"><span class="meta">Exploratory</span><h3>Presidency</h3><p>Examine executive responsibilities, constitutional limits and a possible presidential bid.</p><p class="next">Next: review filings, responsibilities and ballot-access rules.</p></article>
+<article class="path"><span class="meta">Research</span><h3>Senate</h3><p>Study the Senate’s constitutional role, eligibility, state-level elections and accountability.</p><p class="next">Next: document applicable rules by state.</p></article>
+<article class="path"><span class="meta">Research</span><h3>House</h3><p>Study representation, district boundaries, constitutional qualifications and independent civic participation.</p><p class="next">Next: compare publicly available district information.</p></article>
+</div><p class="source-note">Federal registration and ballot access are separate matters. See the <a href="https://www.fec.gov/help-candidates-and-committees/registering-candidate/">FEC candidate guidance</a> and <a href="https://www.fec.gov/help-candidates-and-committees/registering-candidate/gaining-ballot-access/">ballot-access guidance</a> for official information.</p></div></section>
+<section id="record" class="section"><div class="shell"><div class="section-head"><p class="eyebrow">Transparency desk</p><h2>Show the work.</h2><p>A place for dated decisions, corrections and financial disclosures as they become available.</p></div><div class="split">
+<div class="ledger"><h3>Operating rules</h3><dl><div class="entry"><dt>Fundraising</dt><dd>Not offered</dd></div><div class="entry"><dt>Paid promotion</dt><dd>Not planned</dd></div><div class="entry"><dt>Personal data collection</dt><dd>No forms or accounts</dd></div><div class="entry"><dt>Formal campaign status</dt><dd>Not established here</dd></div><div class="entry"><dt>Financial ledger</dt><dd>Pending review</dd></div></dl><p class="small">These are proposed operating constraints, not an audited balance sheet or legal determination. Review compliance before launch or any change in activity.</p></div>
+<div class="records"><div class="record"><time datetime="2026-12-18">December 18, 2026</time><h3>Office web edition prepared</h3><p>Draft charter, roadmap, transparency desk and preservation of the existing Command Center video archive.</p></div><div class="record"><h3>Before public launch</h3><p>Founder approval, independent editorial review, verification of entity and candidate status, applicable disclosure requirements and financial record.</p></div><div class="record"><h3>Corrections &amp; revisions</h3><p>Subsequent approved documents should be dated and retained rather than silently replacing the historical record.</p></div></div>
+</div></div></section>
+<section class="section" id="resources"><div class="shell"><div class="section-head"><p class="eyebrow">Documents &amp; resources</p><h2>Explore the record.</h2></div>
+<div class="resource-list">
+<a class="resource" href="command-center.html"><div><strong>Command Center</strong><small>Preserved video archive and timeline</small></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="resource" href="https://constitution.congress.gov/"><div><strong>Constitution Annotated</strong><small>Congressional Research Service</small></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="resource" href="https://www.fec.gov/"><div><strong>Federal Election Commission</strong><small>Federal election information</small></div><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="resource" href="https://vikramkedar.com/"><div><strong>VikramKedar.com</strong><small>Personal website, separate from this initiative</small></div><span class="arrow" aria-hidden="true">↗</span></a></div></div></section>
+</main>
+<footer class="footer"><div class="shell"><div><h2>Aces &amp; Babes.</h2><p>Office of Vikram Kedar · Review edition</p><p>Independent private initiative, not a government office. No donations, applications or personal information are requested by this page. Proposed content requires review before publication.</p></div><nav aria-label="Footer navigation"><a href="#charter">Charter</a><a href="#roadmap">Roadmap</a><a href="#record">Public record</a><a href="command-center.html">Archive</a></nav></div></footer>
+<script>
+// Preserve the legacy Command Center deep links when the new homepage is eventually approved.
+if (/^#(?:v|p|t)=/.test(location.hash)) location.replace('command-center.html' + location.hash);
+</script>
 </body>
 </html>
