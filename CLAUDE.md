@@ -18,6 +18,15 @@ That version is complete and tested at commit 845296a, and was replaced on
 2026-09-10 by the Command Center. Do not bring it back unless asked. The
 domain (acesandbabes.com) stays.
 
+## Princess Pink home page (2026-12-18)
+
+Vikram, 18:59–19:00 Costa Rica time: "Aces and babes . Com just make the website all
+princess pink" / "In color no words" / "Princes pink". So `index.html` is now a page that is
+Princess Pink `#FF69B4` and nothing else: no words, no links. The Command Center moved,
+unchanged, to `command-center.html` (same folder, so every relative path still works) and is
+reachable at acesandbabes.com/command-center.html; nothing links to it. Wherever this file
+says `index.html` below, read `command-center.html`.
+
 ## Files
 
 | Path | What it is |
